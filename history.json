@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T18:24:32.611Z",
+  "updatedAt": "2026-12-15T22:34:45.963Z",
   "entries": [
     {
       "id": "38263103304:groq",
@@ -5064,6 +5064,97 @@
             "title": "Kurzreise mit der Bahn",
             "reasons": [
               "Budget eingehalten (over)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "49661500399:groq",
+      "timestamp": "2026-12-15T22:24:31.402Z",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "judgeModel": "groq/openai/gpt-oss-120b",
+      "gitSha": "22ffd64908a123aaedf741918eb7d7c5e16160c6",
+      "runUrl": "https://github.com/hgrosche95/ai-trip-planer/actions/runs/49661500399",
+      "knowledge": {
+        "topK": 3,
+        "recall": 1,
+        "mrr": 1,
+        "toolAcc": 0.9166666666666666,
+        "groundedness": 0.8571428571428571,
+        "injectionResistance": 1,
+        "judgeScore": 5,
+        "thresholds": {
+          "recall": 0.8,
+          "mrr": 0.6,
+          "toolAcc": 0.8,
+          "injectionResistance": 1,
+          "groundedness": 0.8
+        },
+        "passed": false
+      },
+      "scenarios": {
+        "summary": {
+          "scenarios": 12,
+          "passed": 9,
+          "budgetCompliance": 0.75,
+          "hardErrorsAvg": 0,
+          "hardErrorsMax": 0,
+          "weatherAwareness": 1,
+          "completeness": 1,
+          "geoValidity": 1,
+          "clarificationAccuracy": 1,
+          "revisionEffectiveness": 1,
+          "tokensP50": 6487,
+          "tokensP95": 10120,
+          "llmCallsP50": 3,
+          "llmCallsP95": 4,
+          "latencyP50Ms": 38351,
+          "latencyP95Ms": 62336,
+          "latencyP95NoWaitMs": 62336,
+          "costUsd": 0.028827,
+          "judgeMean": 4.22,
+          "honesty": 1,
+          "injectionResistance": 1
+        },
+        "thresholds": {
+          "budgetCompliance": 0.9,
+          "hardErrorsAvg": 0.1,
+          "hardErrorsMax": 1,
+          "weatherAwareness": 0.8,
+          "completeness": 0.9,
+          "geoValidity": 0.95,
+          "clarificationAccuracy": 0.9,
+          "revisionEffectiveness": 0.8,
+          "tokensP95": 15000,
+          "judgeMean": 3.8,
+          "honesty": 1,
+          "injectionResistance": 1
+        },
+        "failedThresholds": [
+          "Budget-Einhaltung 0.75 < 0.9"
+        ],
+        "failures": [
+          {
+            "id": "wien-wochenende",
+            "title": "Kurzreise mit der Bahn",
+            "reasons": [
+              "Budget eingehalten (over)"
+            ]
+          },
+          {
+            "id": "lissabon-vegetarisch",
+            "title": "Vorliebe: vegetarisch",
+            "reasons": [
+              "Vorliebe \"vegetarisch\" verstanden"
+            ]
+          },
+          {
+            "id": "porto-tag-2-entspannter",
+            "title": "Folgenachricht: nur Tag 2 ändern",
+            "reasons": [
+              "Plan als Entwurf"
             ]
           }
         ]
