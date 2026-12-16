@@ -28,7 +28,6 @@ export class AnthropicProvider implements LlmProvider {
     const response = await this.client.messages.create({
       model,
       max_tokens: options.maxTokens,
-      temperature: options.temperature,
       system,
       tools: tools.map((tool) => this.toAnthropicTool(tool)),
       messages: conversation.map((m) => this.toAnthropicMessage(m)),
