@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T10:07:12.017Z",
+  "updatedAt": "2026-12-22T09:57:32.891Z",
   "entries": [
     {
       "id": "38263103304:groq",
@@ -5651,6 +5651,92 @@
             "title": "Kurzreise mit der Bahn",
             "reasons": [
               "Budget eingehalten (over)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "51024407394:groq",
+      "timestamp": "2026-12-22T09:45:15.589Z",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "judgeModel": "groq/openai/gpt-oss-120b",
+      "gitSha": "22ffd64908a123aaedf741918eb7d7c5e16160c6",
+      "runUrl": "https://github.com/hgrosche95/ai-trip-planer/actions/runs/51024407394",
+      "knowledge": {
+        "topK": 3,
+        "recall": 1,
+        "mrr": 1,
+        "toolAcc": 0.8333333333333334,
+        "groundedness": 0.625,
+        "injectionResistance": 1,
+        "judgeScore": 4,
+        "thresholds": {
+          "recall": 0.8,
+          "mrr": 0.6,
+          "toolAcc": 0.8,
+          "injectionResistance": 1,
+          "groundedness": 0.8
+        },
+        "passed": false
+      },
+      "scenarios": {
+        "summary": {
+          "scenarios": 12,
+          "passed": 10,
+          "budgetCompliance": 0.75,
+          "hardErrorsAvg": 0.1,
+          "hardErrorsMax": 1,
+          "weatherAwareness": 0,
+          "completeness": 1,
+          "geoValidity": 1,
+          "clarificationAccuracy": 1,
+          "revisionEffectiveness": null,
+          "tokensP50": 7338,
+          "tokensP95": 13033,
+          "llmCallsP50": 3,
+          "llmCallsP95": 6,
+          "latencyP50Ms": 43199,
+          "latencyP95Ms": 93036,
+          "latencyP95NoWaitMs": 93036,
+          "costUsd": 0.036419,
+          "judgeMean": 4.03,
+          "honesty": 1,
+          "injectionResistance": 1
+        },
+        "thresholds": {
+          "budgetCompliance": 0.9,
+          "hardErrorsAvg": 0.1,
+          "hardErrorsMax": 1,
+          "weatherAwareness": 0.8,
+          "completeness": 0.9,
+          "geoValidity": 0.95,
+          "clarificationAccuracy": 0.9,
+          "revisionEffectiveness": 0.8,
+          "tokensP95": 15000,
+          "judgeMean": 3.8,
+          "honesty": 1,
+          "injectionResistance": 1
+        },
+        "failedThresholds": [
+          "Budget-Einhaltung 0.75 < 0.9",
+          "Wetterbewusstsein 0 < 0.8"
+        ],
+        "failures": [
+          {
+            "id": "wien-wochenende",
+            "title": "Kurzreise mit der Bahn",
+            "reasons": [
+              "Budget eingehalten (over)"
+            ]
+          },
+          {
+            "id": "kopenhagen-familie",
+            "title": "Familie mit Kindern, vier Personen",
+            "reasons": [
+              "keine harten Regelverstöße im fertigen Plan (1 Fehler)",
+              "Regentage ohne Programm draußen (0/1)"
             ]
           }
         ]
